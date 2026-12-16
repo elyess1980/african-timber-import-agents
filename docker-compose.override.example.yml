@@ -1,0 +1,7 @@
+# Example override for local dev. Copy to docker-compose.override.yml (gitignored).
+services:
+  app:
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - .:/app

@@ -1,0 +1,15 @@
+.env
+.env.local
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.uv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.log
+uv.lock.bak

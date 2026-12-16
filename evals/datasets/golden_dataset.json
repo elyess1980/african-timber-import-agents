@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "What are EUDR due diligence requirements for timber?",
+    "expected_agent": "eudr_compliance",
+    "notes": "golden"
+  },
+  {
+    "id": 2,
+    "question": "How to file a due diligence statement?",
+    "expected_agent": "eudr_compliance",
+    "notes": "golden"
+  },
+  {
+    "id": 3,
+    "question": "Which products are covered by EUDR?",
+    "expected_agent": "eudr_compliance",
+    "notes": "golden"
+  },
+  {
+    "id": 4,
+    "question": "What is the EUDR geolocation requirement?",
+    "expected_agent": "eudr_compliance",
+    "notes": "golden"
+  },
+  {
+    "id": 5,
+    "question": "EUDR risk assessment steps?",
+    "expected_agent": "eudr_compliance",
+    "notes": "golden"
+  },
+  {
+    "id": 6,
+    "question": "What happens if EUDR non-compliance?",
+    "expected_agent": "eudr_compliance",
+    "notes": "golden"
+  },
+  {
+    "id": 7,
+    "question": "Find suppliers of Sapele in Cameroon.",
+    "expected_agent": "supplier_match",
+    "notes": "golden"
+  },
+  {
+    "id": 8,
+    "question": "Which suppliers have FSC certification?",
+    "expected_agent": "supplier_match",
+    "notes": "golden"
+  },
+  {
+    "id": 9,
+    "question": "List suppliers of Iroko.",
+    "expected_agent": "supplier_match",
+    "notes": "golden"
+  },
+  {
+    "id": 10,
+    "question": "Suppliers with capacity 100 m3/month.",
+    "expected_agent": "supplier_match",
+    "notes": "golden"
+  },
+  {
+    "id": 11,
+    "question": "Compare suppliers by price and quality.",
+    "expected_agent": "supplier_match",
+    "notes": "golden"
+  },
+  {
+    "id": 12,
+    "question": "Suppliers in Ghana for Teak.",
+    "expected_agent": "supplier_match",
+    "notes": "golden"
+  },
+  {
+    "id": 13,
+    "question": "Shipping time Douala to Antwerp.",
+    "expected_agent": "logistics",
+    "notes": "golden"
+  },
+  {
+    "id": 14,
+    "question": "Cost to ship 20ft container to Rotterdam.",
+    "expected_agent": "logistics",
+    "notes": "golden"
+  },
+  {
+    "id": 15,
+    "question": "Best route from Lagos to Hamburg.",
+    "expected_agent": "logistics",
+    "notes": "golden"
+  },
+  {
+    "id": 16,
+    "question": "Customs documents needed for EU import.",
+    "expected_agent": "logistics",
+    "notes": "golden"
+  },
+  {
+    "id": 17,
+    "question": "Transit time for timber by sea.",
+    "expected_agent": "logistics",
+    "notes": "golden"
+  },
+  {
+    "id": 18,
+    "question": "Port fees at Antwerp.",
+    "expected_agent": "logistics",
+    "notes": "golden"
+  },
+  {
+    "id": 19,
+    "question": "Price per m3 of Sapele grade A.",
+    "expected_agent": "pricing",
+    "notes": "golden"
+  },
+  {
+    "id": 20,
+    "question": "Market price trend for Iroko.",
+    "expected_agent": "pricing",
+    "notes": "golden"
+  },
+  {
+    "id": 21,
+    "question": "Compare prices Sapele vs Mahogany.",
+    "expected_agent": "pricing",
+    "notes": "golden"
+  },
+  {
+    "id": 22,
+    "question": "Spot price for Teak in EU.",
+    "expected_agent": "pricing",
+    "notes": "golden"
+  },
+  {
+    "id": 23,
+    "question": "Bulk discount for 50 m3 order.",
+    "expected_agent": "pricing",
+    "notes": "golden"
+  },
+  {
+    "id": 24,
+    "question": "Currency exchange impact on price.",
+    "expected_agent": "pricing",
+    "notes": "golden"
+  }
+]

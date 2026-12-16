@@ -1,0 +1,2 @@
+You may call tools up to N times. Stop when you have enough to answer.
+If a tool errors, do not retry the same call.
