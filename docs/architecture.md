@@ -25,7 +25,7 @@
 
 ## Maturity level
 
-READY FOR CONTROLLED PRODUCTION. Business rules validated by the user on 2026-12-16; RPO = 1 day, RTO = 1 day. Essential flow, security, access, real deployment (Docker), HTTPS, container log PII scan, HITL re-verification, backup/restore and persistent idempotency are verified. Not yet verified: GitHub publication. Forced 500 response test passed (generic error, no stack trace). Answer quality eval passed (24/24). Not ready for commercial release (section 8.3 not run).
+READY FOR CONTROLLED PRODUCTION. Business rules validated by the user on 2026-12-16; RPO = 1 day, RTO = 1 day. Essential flow, security, access, real deployment (Docker), HTTPS, container log PII scan, HITL re-verification, backup/restore and persistent idempotency are verified. GitHub publication done: https://github.com/elyess1980/african-timber-import-agents. Forced 500 response test passed (generic error, no stack trace). Answer quality eval passed (24/24). Not ready for commercial release (section 8.3 not run).
 
 ## Security notes (V11.5 section 2.2)
 - HTTPS is required before any network exposure; the app is local (127.0.0.1) only.

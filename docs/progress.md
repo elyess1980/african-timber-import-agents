@@ -30,7 +30,7 @@ V11.5 alignment (docs and tracking updated; technical stack unchanged except dep
 - Answer quality: evals/suites/answer_quality.py -> 24/24 passed (non-empty, PII-free answers).
 
 ## NOT verified
-- GitHub publication (none requested; no git repository initialized).
+- None for the scope of this project (publication done: https://github.com/elyess1980/african-timber-import-agents).
 
 ## Business decisions pending
 - Domain professional review for EUDR obligations.
